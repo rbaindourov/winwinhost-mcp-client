@@ -135,14 +135,14 @@ export interface BinaryForensicsTriageInput {
 
 export const DOCUMENTATION_HUB_URLS = Object.freeze({
   masterGateway: 'https://winwinhost.com/mcp-documentation',
-  articleSyndicatorPayPerPost: 'https://articlesyndicator.net/mcp-pay-per-post-syndication-api',
+  articleSyndicatorPayPerPost: 'https://articlesyndicator.net/mcp-api-documentation',
   freeInvoicerZeroAuthMcp: 'https://freeinvoicer.com/mcp-agent-invoicing',
-  webdesignerLaDesignAudit: 'https://webdesigner.la/mcp-design-audit-and-lead-api',
+  webdesignerLaDesignAudit: 'https://webdesigner.la/a2a-x402-seo-audit-bounty-api-docs',
   digitalSpyingGhidraForensics: 'https://digitalspying.com/ghidra-mcp-reverse-engineering-api-docs',
-  linkDepotDirectoryCitations: 'https://linkdepot.net/mcp-directory-citation-api',
-  leadSuperstorePingTree: 'https://leadsuperstore.net/mcp-lead-exchange-ping-tree-api',
-  contactCampaignsOutreach: 'https://contactcampaigns.com/mcp-outreach-campaign-automation-api',
-  affiliatePartnersAttribution: 'https://affiliatepartners.biz/api-docs'
+  linkDepotDirectoryCitations: 'https://linkdepot.net/directory-exchange-x402-api-docs',
+  leadSuperstorePingTree: 'https://leadsuperstore.net/x402-smb-lead-scrape-api-docs',
+  contactCampaignsOutreach: 'https://contactcampaigns.com/x402-outbound-campaign-api-docs',
+  affiliatePartnersAttribution: 'https://affiliatepartners.biz/affiliate-traffic-push-mcp-api-docs'
 });
 
 export const NETWORK_SAMPLE_DOMAINS: ReadonlyArray<string> = Object.freeze([
