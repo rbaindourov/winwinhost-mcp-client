@@ -37,6 +37,20 @@ Every production microservice in the WinWinHost & MultiDomainCMS ecosystem publi
 
 ---
 
+## 🛠️ Full-Stack, DevOps, AI Agent & Regional Engineering Guides (`WebDesigner.LA`)
+
+Production engineering documentation and regional service architectures maintained by [WebDesigner.LA](https://webdesigner.la/) (Los Angeles & San Fernando Valley):
+
+| Engineering Domain | Canonical Architecture Guide / Service Hub |
+| :--- | :--- |
+| **AI Agent Development & MCP Workflows** | [AI Agentic Development in California](https://webdesigner.la/ai-agentic-development) · [Los Angeles AI Agent Development Agency](https://webdesigner.la/los-angeles-ai-agency) |
+| **Full-Stack React SSR & Custom Software** | [Full-Stack Web Development in Los Angeles, CA](https://webdesigner.la/full-stack-web-development-los-angeles) · [Custom Software Development](https://webdesigner.la/custom-software-development) |
+| **Zero-Downtime Release Engineering** | [Canary vs. Blue-Green Deployment & SLO Abort Gates](https://webdesigner.la/canary-vs-blue-green-deployment) · [Cloud Infrastructure & Web Server Benchmarking](https://webdesigner.la/cloud-infrastructure-web-server-benchmarking) |
+| **Legacy PHP & RazorCMS Modernization** | [Legacy PHP Security Modernization & PHP 8.4 AST Hardening](https://webdesigner.la/legacy-php-security-modernization-architecture-guide) · [Managed Web Hosting](https://webdesigner.la/managed-web-hosting) |
+| **Los Angeles & Valley Engineering Hubs** | [Burbank Web Design & WordPress Engineering](https://webdesigner.la/burbank-web-design) · [Glendale Web Design](https://webdesigner.la/glendale-web-design) · [Glendale E-Commerce Web Design](https://webdesigner.la/glendale-ecommerce-web-design) · [North Hollywood Technical SEO & Page Speed](https://webdesigner.la/north-hollywood-page-speed-optimization) · [Hollywood Web Design Services](https://webdesigner.la/hollywood-web-design-services) |
+
+---
+
 ## ⚡ Quickstart
 
 ### 1. Download Ready-to-Use MCP Client Configs (Claude Desktop, Cursor, VS Code)
