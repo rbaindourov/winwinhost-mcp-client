@@ -13,11 +13,11 @@ Every production microservice in the WinWinHost & MultiDomainCMS ecosystem publi
 | **WinWinHost Unified MCP Gateway** | 14+ MCP Tools (`SSE` & JSON-RPC), RBAC Scopes, Prometheus/Loki Telemetry & Affiliate Campaigns | [`https://winwinhost.com/mcp-documentation`](https://winwinhost.com/mcp-documentation) |
 | **WinWinHost Ahrefs-Parity SEO Studio** | Topological PageRank (`DR 1-100` / `UR 1-100`), Link Intersect, Contextual Backlink Finder & GSC Radar | [`https://winwinhost.com/seo-studio`](https://winwinhost.com/seo-studio) |
 | **ArticleSyndicator Pay-Per-Post & x402** | 93-Domain Permanent Article Syndication (`$1.00 USDC` on Base L2 Chain ID `8453` or PayPal/Card) | [`https://articlesyndicator.net/mcp-api-documentation`](https://articlesyndicator.net/mcp-api-documentation) |
-| **FreeInvoicer Zero-Auth Agent Invoicing** | Instant US-Letter HTML & Vector PDF Invoice Generation + Email Dispatch (`$0`, No API Key Required) | [`https://freeinvoicer.com/mcp-agent-invoicing`](https://freeinvoicer.com/mcp-agent-invoicing) |
-| **WebDesigner.la Design Audit & Preview API** | Topological PageRank (`UR 1-100`), WCAG 2.1 AA / CWV Audit (`$0.05 USDC`) & White-Label `/preview` | [`https://webdesigner.la/a2a-x402-seo-audit-bounty-api-docs`](https://webdesigner.la/a2a-x402-seo-audit-bounty-api-docs) |
+| **FreeInvoicer Zero-Auth Agent Invoicing** | Instant US-Letter HTML Draft & Peppol UBL XML Generation (`$0` drafts; authenticated Bearer key required for email/webhook dispatch) | [`https://freeinvoicer.com/mcp-agent-invoicing`](https://freeinvoicer.com/mcp-agent-invoicing) |
+| **WebDesigner.la Design Audit & Preview API** | Topological PageRank (`UR 1-100`), WCAG 2.1 AA / CWV Audit (`$0.50 USDC`) & White-Label `/preview` | [`https://webdesigner.la/a2a-x402-seo-audit-bounty-api-docs`](https://webdesigner.la/a2a-x402-seo-audit-bounty-api-docs) |
 | **DigitalSpying Ghidra & REA Binary Forensics** | NSA Ghidra `12.1.4` + REA MCP (`61` Tools) ELF/PE/Mach-O/APK/Wasm Triage & Clean-Room C/Rust Ports | [`https://digitalspying.com/ghidra-mcp-reverse-engineering-api-docs`](https://digitalspying.com/ghidra-mcp-reverse-engineering-api-docs) |
 | **LinkDepot Curated Directory Citations** | Permanent `rel="dofollow"` Contextual Directory Listings Across 12 Thematic Silos (`$9.99/mo`) | [`https://linkdepot.net/directory-exchange-x402-api-docs`](https://linkdepot.net/directory-exchange-x402-api-docs) |
-| **LeadSuperstore Ping-Tree Lead Exchange** | Exclusive Geo-Targeted SMB, Legal, Financial & Home-Service Lead Batches (`$0.25 USDC` / `50/50` Rev-Share) | [`https://leadsuperstore.net/x402-smb-lead-scrape-api-docs`](https://leadsuperstore.net/x402-smb-lead-scrape-api-docs) |
+| **LeadSuperstore Ping-Tree Lead Exchange** | Exclusive Geo-Targeted SMB, Legal, Financial & Home-Service Lead Batches (`$2.50 USDC` / `50/50` Rev-Share) | [`https://leadsuperstore.net/x402-smb-lead-scrape-api-docs`](https://leadsuperstore.net/x402-smb-lead-scrape-api-docs) |
 | **ContactCampaigns CAN-SPAM Outreach API** | Svix HMAC Resend Webhooks, MX/SMTP Pre-Flight Scrubbing & Autonomous Multi-Touch Sequences | [`https://contactcampaigns.com/x402-outbound-campaign-api-docs`](https://contactcampaigns.com/x402-outbound-campaign-api-docs) |
 | **AffiliatePartners Attribution & Ping-Tree** | Multi-Vertical Click/Impression/Lead Tracking & 27-Domain Financial Ping-Tree Waterfall | [`https://affiliatepartners.biz/affiliate-traffic-push-mcp-api-docs`](https://affiliatepartners.biz/affiliate-traffic-push-mcp-api-docs) |
 
@@ -57,16 +57,16 @@ Production engineering documentation and regional service architectures maintain
 
 ```bash
 # Claude Desktop (claude_desktop_config.json)
-curl -sS https://winwinhost.com/api/mcp/client-config/claude_desktop_config.json > claude_desktop_config.json
+curl -sS https://winwinhost.com/api/a2a/mcp/client-config/claude_desktop_config.json > claude_desktop_config.json
 
 # Cursor IDE (.cursor/mcp.json)
-curl -sS https://winwinhost.com/api/mcp/client-config/cursor_mcp.json > .cursor/mcp.json
+curl -sS https://winwinhost.com/api/a2a/mcp/client-config/cursor_mcp.json > .cursor/mcp.json
 
 # VS Code / GitHub Copilot (.vscode/mcp.json)
-curl -sS https://winwinhost.com/api/mcp/client-config/vscode_mcp.json > .vscode/mcp.json
+curl -sS https://winwinhost.com/api/a2a/mcp/client-config/vscode_mcp.json > .vscode/mcp.json
 ```
 
-### 2. Zero-Auth Agent Invoicing (`FreeInvoicer.com`)
+### 2. Zero-Auth Agent Draft Invoicing (`FreeInvoicer.com`)
 
 ```javascript
 const { WinWinHostMcpClient } = require('@winwinhost/mcp-agent-client');
@@ -77,7 +77,7 @@ const receipt = await client.createFreeInvoice({
   clientName: 'Acme Corp',
   clientEmail: 'billing@acme.example.com',
   items: [{ description: 'Clean-Room Wasm Port & Security Audit', quantity: 1, unitPrice: 450 }],
-  sendEmail: true
+  sendEmail: false // Pass apiKey with mcp:write:invoices scope to enable outbound email dispatch
 });
 console.log(receipt.shareableInvoiceUrl, receipt.pdfDownloadUrl);
 ```
